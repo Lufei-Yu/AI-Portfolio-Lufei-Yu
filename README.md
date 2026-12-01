@@ -1,12 +1,9 @@
 
-Here’s a polished GitHub introduction for your **AI-Portfolio-Lufei-Yu** repository README:
-
 # AI-Portfolio-Lufei-Yu
-
 
 ## About Me
 
-I am an Applied AI student at Houston City College. Welcome to my **AI-Portfolio-Lufei-Yu**, a curated portfolio showcasing academic projects, research, and practical implementations in **Artificial Intelligence, Machine Learning, Natural Language Processing, and Deep Learning**.
+I am an Applied AI student at Houston City College. Welcome to my **AI-Portfolio-Lufei-Yu**, a curated portfolio showcasing academic projects, research, and practical implementations in **Artificial Intelligence, Machine Learning, Natural Language Processing, Deep Learning, and Computer Vision **.
 
 This repository serves as a centralized hub for coursework, experiments, and applied AI solutions developed throughout my academic journey. Each project demonstrates hands-on experience with designing intelligent systems, implementing machine learning models, and solving real-world computational problems using modern AI frameworks and tools.
 
