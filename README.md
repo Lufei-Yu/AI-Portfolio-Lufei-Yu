@@ -37,6 +37,12 @@ Projects in this portfolio utilize:
 * **Pandas / NumPy**
 * **Jupyter Notebook**
 * **Git & GitHub**
+* **OpenAI API**
+* **Streamlit**
+* **Pydantic**
+* **Generative AI**
+* **Large Language Models (LLMs)**
+* **Natural Language Processing (NLP)**
 
 ## Purpose
 
