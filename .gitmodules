@@ -8,7 +8,7 @@
 	path = Projects/ITAI2376_Deep Learning
 	url = https://github.com/Lufei-Yu/ITAI-2376-Deep-Learning-Artificial-Intelligence.git
 [submodule "ITAI-2372_Artificial-Intel-Applications"]
-	path = ITAI-2372_Artificial-Intel-Applications
+	path = Projects/ITAI-2372-Artificial-Intelligence-Applications/ITAI-2372_Artificial-Intel-Applications
 	url = https://github.com/Lufei-Yu/ITAI-2372_Artificial-Intel-Applications.git
 [submodule "projects/ITAI-2372-Artificial-Intelligence-Applications"]
 	path = projects/ITAI-2372-Artificial-Intelligence-Applications
