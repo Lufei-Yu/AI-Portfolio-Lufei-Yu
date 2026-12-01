@@ -20,7 +20,7 @@ This portfolio includes work in:
 * **Deep Learning Artificial Intelligence**
   Neural networks, deep architectures, optimization techniques, and AI-driven applications
 
-* **Computer Vision (ITAI-1378)**
+* **Computer Vision**
   Hands-on projects in image processing, image classification, Convolutional Neural Networks (CNNs), object detection using transfer learning, and Visual Language Models (VLMs). 
  
 * **Applied AI Projects**
